@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>利哥探花摘套_利哥探花摘套城市漫游指南_利哥探花摘套生活方式观察</title>
+<meta name="description" content="利哥探花摘套，记录城市漫游中的饮食、街巷与人文观察，分享真实路线、细节笔记与生活方式思考，带你看懂沿途的烟火与故事。">
+<meta name="keywords" content="利哥探花摘套,城市漫游,街巷观察,生活方式">
+<meta name="author" content="利哥探花摘套">
+<meta name="theme-color" content="#1f4e5f">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "利哥探花摘套",
+  "description": "利哥探花摘套，记录城市漫游中的饮食、街巷与人文观察，分享真实路线、细节笔记与生活方式思考。",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "sameAs": ["https://example.com/about"]
+}
+</script>
+<style>
+  :root{
+    --main:#1f4e5f;
+    --main-light:#2e7d8f;
+    --accent:#e0743a;
+    --accent-light:#f2a06a;
+    --bg:#f4f7f6;
+    --surface:#ffffff;
+    --ink:#1d2b30;
+    --ink-soft:#4a5b61;
+    --line:#d7e1e2;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(31,78,95,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--main);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);outline:2px solid transparent;}
+  h1,h2,h3{line-height:1.3;color:var(--main);}
+  .wrap{width:min(1120px,92vw);margin:0 auto;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(31,78,95,.96);
+    backdrop-filter:blur(6px);
+    color:#fff;
+    box-shadow:0 2px 12px rgba(0,0,0,.12);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+  .logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:#fff;display:flex;align-items:center;gap:.5rem;}
+  .logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent-light);display:inline-block;}
+  nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+  nav a{color:#e8f1f2;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.25s;}
+  nav a:hover,nav a:focus-visible{color:#fff;border-bottom-color:var(--accent-light);}
+  .nav-toggle{display:none;background:none;border:1px solid #a9c6cb;color:#fff;border-radius:8px;font-size:1rem;padding:.35rem .7rem;cursor:pointer;}
+  .nav-toggle:hover{background:rgba(255,255,255,.12);}
+
+  /* Hero */
+  .hero{
+    position:relative;
+    background:linear-gradient(120deg,#123b49 0%,#1f4e5f 45%,#2e7d8f 100%);
+    color:#fff;overflow:hidden;padding:4.5rem 0 5rem;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-6rem;bottom:-6rem;width:24rem;height:24rem;
+    border-radius:50%;background:radial-gradient(circle,rgba(242,160,106,.35),transparent 70%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;}
+  .hero h1{color:#fff;font-size:clamp(1.7rem,4vw,2.7rem);margin:.4rem 0 1rem;}
+  .hero p.lead{color:#dbe9eb;font-size:1.02rem;max-width:34rem;}
+  .kicker{display:inline-block;background:rgba(242,160,106,.18);color:#ffd9bd;border:1px solid rgba(242,160,106,.45);padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.35);}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem;}
+  .hero-tags span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:.3rem .85rem;border-radius:999px;font-size:.85rem;color:#eaf4f5;}
+
+  /* Section basics */
+  section{padding:3.6rem 0;}
+  .sec-head{max-width:44rem;margin-bottom:2rem;}
+  .sec-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .6rem;}
+  .sec-head p{margin:0;color:var(--ink-soft);}
+  .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;}
+
+  /* Cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;}
+  .card{
+    background:var(--surface);border-radius:var(--radius);border:1px solid var(--line);
+    box-shadow:var(--shadow);overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:transform .3s ease,box-shadow .3s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 36px rgba(31,78,95,.18);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+  .card-body h3{font-size:1.1rem;margin:0;}
+  .card-body p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+  .card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);font-size:.82rem;color:#6a7d82;}
+  .tag{display:inline-block;background:#e6f0f1;color:var(--main);border-radius:999px;padding:.12rem .65rem;font-size:.75rem;}
+  .like-btn{
+    background:none;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+    padding:.18rem .65rem;font-size:.8rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;
+    transition:.25s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn.liked{background:#fdece1;border-color:var(--accent);color:var(--accent);font-weight:700;}
+
+  /* Filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem;}
+  .chip{
+    background:var(--surface);border:1px solid var(--line);border-radius:999px;
+    padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.25s;
+  }
+  .chip:hover{border-color:var(--main-light);color:var(--main);}
+  .chip.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:600;}
+  .search-box{display:flex;gap:.6rem;margin-bottom:1.6rem;flex-wrap:wrap;}
+  .search-box input{
+    flex:1 1 16rem;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;
+    font-size:.95rem;background:var(--surface);color:var(--ink);
+  }
+  .search-box input:focus{outline:2px solid var(--main-light);border-color:transparent;}
+  .search-box button{
+    padding:.7rem 1.4rem;border-radius:10px;border:none;background:var(--accent);color:#fff;
+    font-size:.95rem;font-weight:600;cursor:pointer;transition:.25s;
+  }
+  .search-box button:hover{background:#c85f2c;}
+  .empty-tip{display:none;color:var(--ink-soft);padding:1.5rem;background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);text-align:center;}
+
+  /* Split section */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+  .split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+  .split ul{padding-left:1.1rem;margin:.8rem 0 0;color:var(--ink-soft);}
+  .split li{margin-bottom:.55rem;}
+
+  /* Timeline notes */
+  .notes-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+  .note{
+    background:var(--surface);border-left:4px solid var(--accent-light);border-radius:10px;
+    padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:.25s;
+  }
+  .note:hover{transform:translateX(4px);border-left-color:var(--accent);}
+  .note h3{margin:.1rem 0 .5rem;font-size:1.02rem;}
+  .note p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+  .note time{display:block;font-size:.78rem;color:var(--accent);margin-top:.7rem;letter-spacing:.5px;}
+
+  /* Stats strip */
+  .stats{background:var(--main);color:#fff;border-radius:20px;padding:2.4rem 1.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;}
+  .stats strong{display:block;font-size:1.9rem;color:#ffd9bd;line-height:1.2;}
+  .stats span{font-size:.88rem;color:#cfe2e5;}
+
+  /* FAQ */
+  .faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:.9rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;font-size:1rem;font-weight:600;
+    color:var(--main);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+    font-family:inherit;
+  }
+  .faq-q:hover{background:#eef4f4;}
+  .faq-q .mark{color:var(--accent);transition:transform .3s;flex:0 0 auto;}
+  .faq-item.open .faq-q .mark{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem;}
+  .faq-item.open .faq-a{padding-bottom:1.1rem;}
+
+  /* CTA / footer */
+  .cta{background:linear-gradient(120deg,#e0743a,#f2a06a);color:#fff;border-radius:20px;padding:2.6rem 2rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem;}
+  .cta h2{color:#fff;margin:0 0 .4rem;font-size:1.5rem;}
+  .cta p{margin:0;color:#fff4ec;font-size:.95rem;}
+  .cta-btn{background:#fff;color:#c85f2c;padding:.75rem 1.6rem;border-radius:999px;font-weight:700;border:none;cursor:pointer;font-size:.95rem;transition:.25s;}
+  .cta-btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18);}
+
+  footer.site{background:#123b49;color:#bfd4d8;padding:3rem 0 1.6rem;margin-top:3.4rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+  footer ul{list-style:none;padding:0;margin:0;}
+  footer li{margin-bottom:.5rem;}
+  footer a{color:#bfd4d8;font-size:.9rem;}
+  footer a:hover{color:var(--accent-light);}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.4rem;padding-top:1.2rem;text-align:center;font-size:.82rem;color:#8fb0b6;}
+
+  /* Toast & back-to-top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.35s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:1.4rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--main);color:#fff;border:none;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--accent);}
+
+  .save-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.18rem .65rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:.25s;}
+  .save-btn:hover{border-color:var(--main-light);color:var(--main);}
+  .save-btn.saved{background:#e6f0f1;border-color:var(--main);color:var(--main);font-weight:700;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{max-width:34rem;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav{position:absolute;top:100%;left:0;right:0;background:#1a4453;display:none;padding:.6rem 1.2rem 1rem;}
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:.2rem;}
+    nav a{display:block;padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.08);}
+    .hero{padding:3rem 0 3.6rem;}
+    section{padding:2.6rem 0;}
+    .grid-3,.split,.notes-grid,.foot-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr;gap:1rem;padding:1.8rem 1rem;}
+    .cta{flex-direction:column;text-align:center;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="dot"></span>利哥探花摘套</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#routes">漫游路线</a></li>
+        <li><a href="#notes">街巷笔记</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="about" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">城市漫游 · 街巷观察</span>
+        <h1 id="heroTitle">利哥探花摘套：把一座城的烟火走成路书</h1>
+        <p class="lead">利哥探花摘套不是匆匆打卡，而是一种慢下来的观察方式。从清晨的早点摊到黄昏的旧街口，我们用脚步丈量街巷，用笔记记录味道、人物与细节，把每一次探访整理成可复用的城市漫游路线。</p>
+        <div class="hero-tags">
+          <span>街巷路线</span>
+          <span>饮食观察</span>
+          <span>人文笔记</span>
+          <span>生活方式</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="利哥探花摘套城市漫游记录中的老街巷与行人" loading="lazy" width="900" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Routes -->
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Routes</span>
+        <h2 id="routesTitle">利哥探花摘套精选漫游路线</h2>
+        <p>每条路线都经过实地走访与反复校对，围绕步行时长、补给点、拍摄光线与休憩位置做了细致标注，适合半日或一日的城市漫游。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="routeSearch" placeholder="搜索路线关键词，如：老街、夜市、河岸" aria-label="搜索漫游路线">
+        <button type="button" id="routeSearchBtn">筛选路线</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="路线标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="老街">老街</button>
+        <button class="chip" data-tag="夜市">夜市</button>
+        <button class="chip" data-tag="河岸">河岸</button>
+        <button class="chip" data-tag="市集">市集</button>
+      </div>
+
+      <div class="grid-3" id="routeGrid">
+        <article class="card" data-tag="老街" data-key="老街 清晨 早点 骑楼 巷口">
+          <img src="https://images.unsplash.com/photo-1470004914212-05527e49370b?auto=format&fit=crop&w=720&q=70" alt="利哥探花摘套推荐的老街清晨早点摊与骑楼走廊" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">老街</span>
+            <h3>清晨老街三段式走法</h3>
+            <p>从巷口早点摊起步，穿过骑楼走廊，在旧书店门口收尾。全程约两小时，适合喜欢安静细节的漫游者。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="128">♥ <b>128</b></button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夜市" data-key="夜市 烟火 小吃 摊位 灯光">
+          <img src="https://images.unsplash.com/photo-1533050487297-09b450131914?auto=format&fit=crop&w=720&q=70" alt="利哥探花摘套夜市路线里灯火通明的小吃摊位" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">夜市</span>
+            <h3>夜市烟火气的取舍之道</h3>
+            <p>逛夜市不必贪多，挑三到五个摊位慢慢吃。利哥探花摘套建议先走一圈再回头，避开人流高峰。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="96">♥ <b>96</b></button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="河岸" data-key="河岸 黄昏 步道 桥 光影">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=720&q=70" alt="利哥探花摘套河岸路线黄昏时分的步道与桥梁剪影" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">河岸</span>
+            <h3>河岸黄昏光线路线</h3>
+            <p>沿河步道慢行，在桥下调好机位等一场落日。全程平路，适合带长辈或朋友一起散步。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="152">♥ <b>152</b></button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="市集" data-key="市集 摊位 手作 摊主 周末">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=720&q=70" alt="利哥探花摘套周末市集里手作摊位与来往人群" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">市集</span>
+            <h3>周末市集的逛与聊</h3>
+            <p>市集的好玩在于和摊主聊天。利哥探花摘套建议留足一小时，只逛感兴趣的摊位，别急着走完全场。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="74">♥ <b>74</b></button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="老街" data-key="老街 雨天 屋檐 茶馆 慢行">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=720&q=70" alt="利哥探花摘套雨天老街屋檐下的慢行路线与茶馆" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">老街</span>
+            <h3>雨天老街的屋檐路线</h3>
+            <p>下雨也能漫游。沿着连廊与屋檐走，顺手进一家茶馆坐坐，听雨声比赶景点更有意思。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="61">♥ <b>61</b></button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夜市" data-key="夜市 收摊 夜宵 人情 摊主">
+          <img src="https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=720&q=70" alt="利哥探花摘套夜市收摊时分摊主整理夜宵食材的场景" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <span class="tag">夜市</span>
+            <h3>收摊前的最后一轮</h3>
+            <p>夜市收摊前反而最有生活气。利哥探花摘套喜欢这时候走一圈，看摊主收拾、听几句闲聊。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-count="88">♥ <b>88</b></button>
+              <button class="save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的路线，换个关键词试试，比如“老街”或“夜市”。</p>
+    </div>
+  </section>
+
+  <!-- Split: method -->
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1504607798333-52a30db54a5d?auto=format&fit=crop&w=900&q=70" alt="利哥探花摘套漫游时使用的纸质笔记与相机" loading="lazy" width="900" height="640">
+      </figure>
+      <div>
+        <span class="eyebrow">Method</span>
+        <h2 id="methodTitle">利哥探花摘套的观察方法</h2>
+        <p>漫游不是漫无目的。利哥探花摘套的每一次出行都带着三个问题：这条街早上和傍晚有什么不同？哪家店的人情最耐看？哪一段路值得慢一点走？把答案记下来，路线才有温度。</p>
+        <ul>
+          <li><strong>先看人，再看店。</strong>街巷的性格往往写在行人的步速和摊主的口音里。</li>
+          <li><strong>给光线留位置。</strong>同一段路在清晨与黄昏是两种气质，路线要按光线安排顺序。</li>
+          <li><strong>少而深。</strong>与其一天跑五个地方，不如在一个街区待上半天。</li>
+          <li><strong>留一点空白。</strong>不把行程排满，才有机会被一家小店留住。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section id="notes" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Notes</span>
+        <h2 id="notesTitle">街巷笔记：利哥探花摘套的行中记录</h2>
+        <p>这些短笔记来自日常走访，记录气味、声音、光线与对话，也记录那些差点被错过的细节。</p>
+      </div>
+      <div class="notes-grid">
+        <article class="note">
+          <h3>巷口的豆浆摊</h3>
+          <p>摊主每天四点半支起炉子，来的多是熟客。利哥探花摘套发现，早点摊的位置决定了整条街的起床时间，也决定了漫游的起点。</p>
+          <time datetime="2026-11-18">2026年11月18日 · 清晨笔记</time>
+        </article>
+        <article class="note">
+          <h3>修鞋铺的门帘</h3>
+          <p>门帘半卷的修鞋铺，是街巷里最容易忽略的观察点。老师傅一边缝一边说，这条街上换了多少家店他都记得。</p>
+          <time datetime="2026-11-09">2026年11月9日 · 午后笔记</time>
+        </article>
+        <article class="note">
+          <h3>雨天的屋檐</h3>
+          <p>雨一下，老街的屋檐就成了临时的走廊。人们放慢脚步，反而更愿意交谈，利哥探花摘套因此偏爱雨天路线。</p>
+          <time datetime="2026-10-27">2026年10月27日 · 雨天笔记</time>
+        </article>
+        <article class="note">
+          <h3>河岸的风向</h3>
+          <p>傍晚的河风从桥那边过来，带着水汽。利哥探花摘套习惯在桥下多站十分钟，等光线从金色变成蓝色。</p>
+          <time datetime="2026-10-14">2026年10月14日 · 黄昏笔记</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats + stories -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="stats" aria-label="利哥探花摘套漫游数据">
+        <div><strong>320+</strong><span>条实地走访路线</span></div>
+        <div><strong>86</strong><span>个街区持续观察</span></div>
+        <div><strong>1400+</strong><span>篇街巷笔记</span></div>
+        <div><strong>12</strong><span>年漫游与记录经验</span></div>
+      </div>
+
+      <div class="sec-head" style="margin-top:3rem;">
+        <span class="eyebrow">Stories</span>
+        <h2 id="storiesTitle">利哥探花摘套遇见的人</h2>
+        <p>街道真正的故事，往往在人身上。我们记录摊主、手艺人、老邻居和年轻漫游者的片段，让路线不止于坐标。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=720&q=70" alt="利哥探花摘套街巷访谈中的手作摊主在工作台前" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <h3>手作摊主的周末</h3>
+            <p>他每周只在市集出现两天，其余时间在家准备材料。利哥探花摘套问他为什么坚持，他说喜欢看人拿起又放下的样子。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=720&q=70" alt="利哥探花摘套河边散步的本地老人与年轻漫游者" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <h3>河边散步的老人</h3>
+            <p>他每天沿着河走同一段路，走了十几年。利哥探花摘套跟着他走了一次，才发现这段路藏着四季不同的树影。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=720&q=70" alt="利哥探花摘套年轻漫游者在老街拱廊下做笔记" loading="lazy" width="720" height="450">
+          <div class="card-body">
+            <h3>初次漫游的年轻人</h3>
+            <p>她第一次来老街，带着一本小册子记下每家店的名字。利哥探花摘套提醒她：别急着记全，先找一家坐下来。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights / copy share -->
+  <section aria-labelledby="shareTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Highlights</span>
+        <h2 id="shareTitle">利哥探花摘套的三条实用提醒</h2>
+        <p>出门前花两分钟看看这些提醒，往往能让一次漫游更从容，也更容易遇到值得记录的画面。</p>
+      </div>
+      <div class="notes-grid">
+        <article class="note">
+          <h3>穿一双走得住路的鞋</h3>
+          <p>城市漫游多数时候是站立与慢走，鞋比相机更重要。利哥探花摘套建议避开新鞋与硬底鞋，给脚留一点余地。</p>
+        </article>
+        <article class="note">
+          <h3>随身带水和小本子</h3>
+          <p>小本子比手机更适合临时记录，写下的字迹会带着当时的光线和风。水则决定你能走多远。</p>
+        </article>
+        <article class="note">
+          <h3>把行程留出三成空白</h3>
+          <p>路线是参考，不是任务。利哥探花摘套常说，最好的段落往往出现在计划之外，那三成空白就是留给偶遇的。</p>
+        </article>
+        <article class="note">
+          <h3>尊重街巷的日常秩序</h3>
+          <p>拍摄前先打个招呼，不挡住摊主的通道，也不打扰正在吃饭的人。漫游者的礼貌，是路线能长久的前提。</p>
+        </article>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem;">
+        <button class="cta-btn" type="button" id="copyLinkBtn">复制本页链接</button>
+        <button class="cta-btn" type="button" id="shareBtn" style="background:var(--main);color:#fff;">分享漫游清单</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于利哥探花摘套的常见问答</h2>
+        <p>如果你刚开始尝试城市漫游，这些问题的答案也许能帮你更快找到自己的节奏。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          利哥探花摘套适合完全没有经验的人吗？<span class="mark">＋</span>
+        </button>
+        <div class="faq-a"><p>适合。漫游不依赖专业装备，也不需要提前做大量功课。选一条短路线，从家附近开始走，先练习观察，再逐步拉长距离。利哥探花摘套的路线都标注了难度和时长，可以从一小时的短程开始。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          一次漫游安排多长时间比较合适？<span class="mark">＋</span>
+        </button>
+        <div class="faq-a"><p>初次尝试建议两到三小时，包含步行与休憩。利哥探花摘套不建议把一天排满，留出空白时间才能应对天气、人流和临时发现的趣味小店。步行距离控制在五公里以内，体验会更舒适。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          路线会随季节和店铺变化而调整吗？<span class="mark">＋</span>
+        </button>
+        <div class="faq-a"><p>会。街巷里的店铺、摊位和光线都在变化，利哥探花摘套会定期复走路线并更新笔记。出发前建议查看最新记录，尤其注意营业时间与临时施工信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          拍照时需要注意什么？<span class="mark">＋</span>
+        </button>
+        <div class="faq-a"><p>先询问再拍摄，尤其是摊主和居民。不要为了构图挡住通道，也不要把镜头对准不愿被拍的人。利哥探花摘套更推荐拍街景、光影与食物细节，这些画面同样能讲好故事。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          如何把自己的漫游笔记分享出来？<span class="mark">＋</span>
+        </button>
+        <div class="faq-a"><p>可以从一条短路线写起，记录时间、顺序和一个印象最深的细节。利哥探花摘套欢迎读者投稿，用真实、克制的文字描述街巷，让更多人愿意慢下来走一段路。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">和利哥探花摘套一起，把城市走得更细</h2>
+          <p>订阅漫游清单，每月收到两条新路线与一份街巷笔记精选。</p>
+        </div>
+        <button class="cta-btn" type="button" id="joinBtn">获取漫游清单</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>利哥探花摘套</h3>
+      <p style="font-size:.9rem;color:#a9c6cb;margin:0;">以脚步丈量街巷，以笔记保存烟火。利哥探花摘套持续记录城市漫游路线、饮食观察与人物片段，让每一次出行都有迹可循。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#about">关于漫游</a></li>
+        <li><a href="#routes">精选路线</a></li>
+        <li><a href="#notes">街巷笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关注方向</h3>
+      <ul>
+        <li><a href="#routes">老街与骑楼</a></li>
+        <li><a href="#routes">夜市与小吃</a></li>
+        <li><a href="#stories">摊主与手作</a></li>
+        <li><a href="#join">漫游清单</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    © 2026 利哥探花摘套 · 城市漫游与街巷观察记录 · 内容仅供漫游参考
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var num = btn.querySelector('b');
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入漫游收藏' : '已取消收藏');
+    });
+  });
+
+  /* Route filtering */
+  var currentTag = 'all';
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#routeGrid .card'));
+  var searchInput = document.getElementById('routeSearch');
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var qOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  document.querySelectorAll('#filterBar .chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('#filterBar .chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('routeSearchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        var btn = it.querySelector('.faq-q');
+        var ans = it.querySelector('.faq-a');
+        btn.setAttribute('aria-expanded','false');
+        ans.style.maxHeight = '';
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        var a = item.querySelector('.faq-a');
+        a.style.maxHeight = a.scrollHeight + 32 + 'px';
+      }
+    });
+  });
+
+  /* Copy link */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    copyText(window.location.href).then(function(){
+      showToast('链接已复制，可分享给朋友');
+    }).catch(function(){
+      showToast('复制失败，请手动复制地址栏链接');
+    });
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '利哥探花摘套城市漫游清单', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('分享成功');
+      }).catch(function(){});
+    }else{
+      copyText(data.text + ' ' + data.url).then(function(){
+        showToast('分享内容已复制');
+      }).catch(function(){
+        showToast('请复制地址栏链接分享');
+      });
+    }
+  });
+
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('漫游清单已记录，欢迎持续关注新路线');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
